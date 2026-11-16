@@ -53,6 +53,7 @@ Inspired by [jbranchaud/til](https://github.com/jbranchaud/til). The rule: **one
 | 2026-10-30 | [A 3.1× bigger gate prompt burned 30 min on `⟳ compacting context…` and returned no verdict — scope the diff](til/2026-10-30-gate-prompt-size-compaction-loop.md) | hermes, moa, prompts |
 | 2026-11-08 | [`git rev-parse --is-inside-work-tree` exits 0 and prints `false` — status answers "did git run", not "yes"](til/2026-11-08-is-inside-work-tree-exit-zero-is-not-yes.md) | bash, git, fail-closed |
 | 2026-11-13 | [A policy refusal in an unattended run is exit -1 with empty stdout — not a shell failure](til/2026-11-13-blocked-is-not-failed.md) | bash, cron, tooling |
+| 2026-11-15 | [A missing command piped into `wc -l` reports a confident zero — the pipeline exits with the last stage's status](til/2026-11-15-a-missing-command-piped-to-wc-is-a-confident-zero.md) | bash, pipefail, cron |
 
 ## Format
 
