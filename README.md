@@ -57,6 +57,7 @@ Inspired by [jbranchaud/til](https://github.com/jbranchaud/til). The rule: **one
 | 2026-11-16 | [`cp` writes *through* a symlink; `cp` to a temp name then `mv -f` replaces the link — and `[ -d ]` is true for both](til/2026-11-16-cp-follows-symlink-mv-replaces-it.md) | bash, cp, symlinks, ops-drift |
 | 2026-11-21 | [`cp -p` carries the *source* mode — a reconciler that copies backward silently strips the exec bit](til/2026-11-21-cp-p-carries-source-mode-not-destination.md) | bash, permissions, ops-drift |
 | 2026-11-28 | [`git status` exits 0 with a warning on stderr — a path it could not read just disappears from the porcelain](til/2026-11-28-git-status-exit-zero-is-not-a-complete-scan.md) | git, bash, fail-closed, ops-drift |
+| 2026-11-30 | [`mktemp "$DST.XXXXXX"` produces litter your `*.tmp.*` gitignore rule can't see — put the token in the name](til/2026-11-30-mktemp-suffix-must-match-gitignore.md) | bash, git, mktemp, ops-drift |
 
 ## Format
 
