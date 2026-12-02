@@ -59,6 +59,7 @@ Inspired by [jbranchaud/til](https://github.com/jbranchaud/til). The rule: **one
 | 2026-11-28 | [`git status` exits 0 with a warning on stderr — a path it could not read just disappears from the porcelain](til/2026-11-28-git-status-exit-zero-is-not-a-complete-scan.md) | git, bash, fail-closed, ops-drift |
 | 2026-11-30 | [`mktemp "$DST.XXXXXX"` produces litter your `*.tmp.*` gitignore rule can't see — put the token in the name](til/2026-11-30-mktemp-suffix-must-match-gitignore.md) | bash, git, mktemp, ops-drift |
 | 2026-12-01 | [A repo-internal parity check says PARITY OK while the copy cron actually runs bills at the wrong rate](til/2026-12-01-parity-ok-while-deployed-stale.md) | ops-drift, bash, verification |
+| 2026-12-02 | [A 1.2083× rate "mismatch" was a peak/off-peak blend, not stale pricing](til/2026-12-02-price-blend-not-drift.md) | pricing, verification, meters |
 
 ## Format
 
