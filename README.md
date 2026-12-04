@@ -60,6 +60,7 @@ Inspired by [jbranchaud/til](https://github.com/jbranchaud/til). The rule: **one
 | 2026-11-30 | [`mktemp "$DST.XXXXXX"` produces litter your `*.tmp.*` gitignore rule can't see — put the token in the name](til/2026-11-30-mktemp-suffix-must-match-gitignore.md) | bash, git, mktemp, ops-drift |
 | 2026-12-01 | [A repo-internal parity check says PARITY OK while the copy cron actually runs bills at the wrong rate](til/2026-12-01-parity-ok-while-deployed-stale.md) | ops-drift, bash, verification |
 | 2026-12-02 | [A 1.2083× rate "mismatch" was a peak/off-peak blend, not stale pricing](til/2026-12-02-price-blend-not-drift.md) | pricing, verification, meters |
+| 2026-12-04 | [PARITY OK on two GO_RATES blocks that differ on 28 lines — the values agreed, the bytes didn't](til/2026-12-04-parity-ok-value-equal-not-byte-equal.md) | python, verification, ops-drift |
 
 ## Format
 
