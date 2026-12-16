@@ -63,6 +63,7 @@ Inspired by [jbranchaud/til](https://github.com/jbranchaud/til). The rule: **one
 | 2026-12-04 | [PARITY OK on two GO_RATES blocks that differ on 28 lines — the values agreed, the bytes didn't](til/2026-12-04-parity-ok-value-equal-not-byte-equal.md) | python, verification, ops-drift |
 | 2026-12-10 | [A zero-byte loose object bricks every git command — clear it, then `git fetch` restores it](til/2026-12-10-zero-byte-loose-object-bricks-repo.md) | git, recovery, fail-closed |
 | 2026-12-11 | [A cleanup `rm -f` on the last line *is* the script's exit status — the weekly watcher could never fail](til/2026-12-11-cleanup-last-line-owns-exit-status.md) | bash, exit-codes, cron, fail-closed |
+| 2026-12-15 | [Zero-byte loose objects came back — quarantine the wreckage, `git fetch --refetch`, and prove health with `git cat-file`, not `ls`](til/2026-12-15-zero-byte-objects-recurred-quarantine-and-refetch.md) | git, recovery, git-plumbing |
 
 ## Format
 
