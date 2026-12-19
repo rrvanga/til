@@ -36,7 +36,7 @@ The genuine protocol writes the marker as its own line, so anchor the grep to st
 grep -rn '^\[CRON_FAILURE\]' ~/.hermes/cron/output/ --include='*.md'
 ```
 
-That returned 3 real failures (2026-10-29 ×2, 2026-12-02), each a standalone line right after a ``` fence inside an "Output from job" context — and zero matches on 2026-12-19.
+That returned 3 real failures (2026-10-29 ×2, 2026-12-02), each a standalone line right after an opened code fence inside an "Output from job" context — and zero matches on 2026-12-19.
 
 Because the prompt is embedded on one long line, an unanchored grep can only tell you the prompt exists. For a stricter check, restrict the search to the text after `## Response`; anchoring is the one that costs nothing.
 
